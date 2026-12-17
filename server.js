@@ -33,11 +33,13 @@ const fieldLimits = {
   level: 50, club: 160, social: 500, additionalSocial: 500, followers: 30,
   motivation: 2000, ideas: 2000
 };
-const requiredFields = ['firstName', 'lastName', 'email', 'location', 'sport', 'level', 'social', 'followers', 'motivation'];
+const requiredFields = ['firstName', 'lastName', 'email', 'location', 'sport', 'level', 'followers', 'motivation'];
 const levels = new Set([
   'Freizeit- / Breitensport', 'Ambitionierter Amateursport', 'Leistungs- / Profisport', 'Coaching / Training', 'Sonstiges'
 ]);
+const noPublicProfile = 'no-public-profile';
 const followerRanges = new Set([
+  noPublicProfile,
   'Unter 1.000', '1.000–4.999', '5.000–9.999', '10.000–24.999', '25.000–49.999', '50.000–99.999', '100.000 oder mehr'
 ]);
 const uuidPattern = /^[0-9a-f]{8}-(?:[0-9a-f]{4}-){3}[0-9a-f]{12}$/i;
@@ -65,7 +67,9 @@ function readApplication(body) {
   if (requiredFields.some((name) => fields[name] === '')) return null;
   if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(fields.email)) return null;
   if (!levels.has(fields.level) || !followerRanges.has(fields.followers)) return null;
-  if (!webUrl(fields.social) || (fields.additionalSocial && !webUrl(fields.additionalSocial))) return null;
+  if (fields.followers !== noPublicProfile && !fields.social) return null;
+  if (fields.social && !webUrl(fields.social)) return null;
+  if (fields.additionalSocial && !webUrl(fields.additionalSocial)) return null;
 
   return { ...fields, privacy: true };
 }

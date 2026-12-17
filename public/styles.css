@@ -144,16 +144,66 @@ h3 { font-size: 30px; }
 .hero a:focus-visible, .site-footer a:focus-visible { outline-color: white; }
 .button:disabled { opacity: .63; cursor: wait; }
 
-.application-section { background: var(--surface); margin-top: clamp(25px, 4vw, 54px); padding-block: clamp(41px, 5vw, 72px); }
+.ambassador-hero {
+  display: grid;
+  grid-template-columns: minmax(0, .94fr) minmax(0, 1.06fr);
+  margin-top: 6px;
+}
+.ambassador-hero::before { content: none; }
+.ambassador-hero .hero-inner { min-height: clamp(450px, 42vw, 600px); padding: clamp(28px, 4vw, 58px); }
+.ambassador-hero .hero-copy { width: 100%; }
+.ambassador-hero h1 { font-size: clamp(48px, 5.7vw, 82px); }
+.ambassador-hero h1 em { color: var(--lime); font-style: normal; }
+.ambassador-hero .hero-copy > p:not(.eyebrow) { max-width: 39ch; color: #e4edf1; font-size: clamp(16px, 1.33vw, 19px); }
+.ambassador-hero-photo {
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  max-height: 600px;
+  object-fit: cover;
+  object-position: center 41%;
+}
+.hero-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; margin-top: 26px; }
+.ambassador-hero .hero-actions .button { margin: 0; }
+.hero-team-link { color: white; text-underline-offset: 4px; font-size: .92rem; }
+.hero-team-link:hover { color: var(--lime); }
+.hero-team-link span { margin-left: 4px; }
+
+.community-section {
+  display: grid;
+  grid-template-columns: minmax(0, .88fr) minmax(0, 1.12fr);
+  gap: clamp(32px, 6vw, 95px);
+  align-items: center;
+  padding-block: clamp(46px, 7vw, 102px);
+  scroll-margin-top: 15px;
+}
+.community-copy h2, .application-guide h2, .team-section h2, .home-categories h2 { margin: 0 0 15px; color: var(--navy); }
+.community-copy p { margin-block: 0 14px; max-width: 53ch; color: var(--muted); font-size: 1.04rem; }
+.community-photos {
+  display: grid;
+  grid-template-columns: minmax(0, 1.06fr) minmax(0, .94fr);
+  gap: 12px;
+  min-height: clamp(240px, 28vw, 375px);
+}
+.community-photos img {
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  object-fit: cover;
+  border-radius: var(--radius);
+}
+.community-court { object-position: 46% center; }
+.community-trail { object-position: 47% center; }
+
+.application-section { background: white; padding-block: clamp(44px, 6vw, 85px); }
 .application-layout { display: grid; grid-template-columns: minmax(0, .87fr) minmax(0, 1.6fr); gap: clamp(38px, 7vw, 108px); align-items: start; }
-.program { padding-top: 12px; }
-.program h2, .team-section h2, .home-categories h2 { margin: 12px 0 17px; color: var(--navy); }
-.program > p:not(.eyebrow) { color: var(--muted); max-width: 36ch; font-size: 1.08rem; }
-.program-list { list-style: none; padding: 0; margin: 27px 0; border-top: 1px solid #d5e0ec; }
-.program-list li { display: flex; gap: 14px; padding: 16px 0; border-bottom: 1px solid #d5e0ec; }
-.program-mark {
-  flex: 0 0 28px;
-  height: 28px;
+.application-guide { padding-top: 12px; }
+.application-steps { list-style: none; counter-reset: step; padding: 0; margin: 23px 0 0; }
+.application-steps li { counter-increment: step; display: flex; gap: 14px; padding: 17px 0; border-top: 1px solid #d5e0ec; }
+.application-steps li::before {
+  content: counter(step);
+  flex: 0 0 29px;
+  height: 29px;
   display: grid;
   place-items: center;
   border-radius: 50%;
@@ -161,8 +211,8 @@ h3 { font-size: 30px; }
   background: #e1f4bd;
   font-weight: 700;
 }
-.program-list strong { color: var(--navy); }
-.program-list p { color: var(--muted); margin-top: 3px; font-size: .92rem; }
+.application-steps strong { color: var(--navy); }
+.application-steps p { color: var(--muted); margin-top: 3px; font-size: .95rem; }
 .text-link { display: inline-flex; gap: 8px; align-items: center; color: var(--navy); text-decoration: none; font-weight: 700; }
 .text-link:hover { text-decoration: underline; text-underline-offset: 4px; }
 .application-card { background: white; border: 1px solid #dce3e6; border-radius: var(--radius); padding: clamp(22px, 4vw, 49px); scroll-margin-top: 20px; box-shadow: 0 7px 25px #0e345309; }
@@ -174,6 +224,7 @@ fieldset { min-width: 0; padding: 0; border: 0; margin: 24px 0 0; }
 legend { width: 100%; padding: 0 0 9px; border-bottom: 1px solid #e2e8ef; margin-bottom: 13px; color: var(--navy); font-size: 1.12rem; font-weight: 700; }
 .fields { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px 18px; }
 .full { grid-column: 1 / -1; }
+.field-help { margin-bottom: 12px; font-size: .89rem; color: var(--muted); }
 .fields label { display: block; font-size: .9rem; font-weight: 600; }
 .optional { font-weight: 400; color: var(--muted); }
 .fields input, .fields select, .fields textarea {
@@ -201,7 +252,12 @@ legend { width: 100%; padding: 0 0 9px; border-bottom: 1px solid #e2e8ef; margin
 .confirmation .button { margin-top: 18px; }
 
 .team-section, .home-categories { padding-block: clamp(48px, 6vw, 86px); }
-.team-intro { color: var(--muted); max-width: 63ch; }
+.team-section { background: var(--surface); }
+.team-heading { display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: 12px 28px; }
+.team-heading h2 { margin: 8px 0 0; }
+.team-intro { color: var(--muted); max-width: 43ch; }
+.team-section .profile { background: white; }
+.team-section .profile-image { aspect-ratio: 1.28; }
 .profile-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 22px; margin-top: 28px; }
 .profile { display: flex; flex-direction: column; border: 1px solid #dce3e6; border-radius: var(--radius); overflow: hidden; }
 .profile-image { width: 100%; height: auto; aspect-ratio: 1.55; object-fit: cover; }
@@ -246,10 +302,17 @@ legend { width: 100%; padding: 0 0 9px; border-bottom: 1px solid #e2e8ef; margin
   .program-nav { padding-bottom: 9px; }
   .hero-copy { width: min(60%, 410px); }
   .application-layout { grid-template-columns: 1fr; }
-  .program { padding: 0; }
-  .program > p:not(.eyebrow) { max-width: 52ch; }
-  .program h2 br { display: none; }
+  .application-guide { padding: 0; }
+  .community-section { gap: 28px; }
+  .ambassador-hero .hero-inner { min-height: 410px; }
   .profile-grid { gap: 12px; }
+}
+@media (max-width: 630px) {
+  .ambassador-hero { grid-template-columns: 1fr; }
+  .ambassador-hero .hero-inner { min-height: auto; padding: 26px 22px 24px; }
+  .ambassador-hero-photo { height: auto; max-height: none; aspect-ratio: 1.3; object-position: center 42%; }
+  .community-section { grid-template-columns: 1fr; }
+  .community-photos { min-height: 205px; }
 }
 @media (max-width: 560px) {
   .hero { display: flex; flex-direction: column; }

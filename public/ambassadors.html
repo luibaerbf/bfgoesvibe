@@ -40,40 +40,94 @@
       </nav>
       <nav class="program-nav" aria-label="Ambassador-Programm">
         <a href="#programm">Das Programm</a>
-        <a href="#bewerbung">Bewerbung</a>
         <a href="#team">Gesichter</a>
+        <a href="#bewerbung">Bewerbung</a>
       </nav>
     </div>
 
-    <section class="hero" aria-labelledby="hero-title">
-      <img class="hero-image" src="/assets/ambassador-running.webp" width="1600" height="900" alt="" fetchpriority="high">
-      <div class="shell hero-inner">
+    <section class="hero ambassador-hero" aria-labelledby="hero-title">
+      <div class="hero-inner">
         <div class="hero-copy">
           <p class="eyebrow hero-label">Ambassador-Programm</p>
-          <h1 id="hero-title">Dein Sport.<br>Dein Team.</h1>
-          <p>Du lebst für deinen Sport und steckst andere mit deiner Begeisterung an? Werde Teil des Bauerfeind Sports Ambassador-Teams.</p>
-          <a class="button button-primary" href="#bewerbung">Jetzt bewerben <span aria-hidden="true">→</span></a>
+          <h1 id="hero-title">Dein Sport.<br><em>Deine Leute.</em></h1>
+          <p>Der letzte Kilometer fällt leichter, wenn jemand mitzieht. Werde Bauerfeind Sports Ambassador und bring dieses Gefühl in deine Community.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#bewerbung">Jetzt bewerben <span aria-hidden="true">→</span></a>
+            <a class="hero-team-link" href="#team">Gesichter kennenlernen <span aria-hidden="true">↓</span></a>
+          </div>
+        </div>
+      </div>
+      <img class="ambassador-hero-photo" src="/assets/ambassador-warmup.webp" width="800" height="800" alt="Zwei Läufer tauschen sich auf einer Treppe aus, während sie ihre Schuhe schnüren." fetchpriority="high">
+    </section>
+
+    <section class="community-section shell" id="programm" aria-labelledby="program-title">
+      <div class="community-copy">
+        <h2 id="program-title">Zusammen macht’s mehr Spaß.</h2>
+        <p>Beim Feierabendlauf, auf dem Court oder am Berg: Überall gibt es Menschen, die andere mitziehen. Vielleicht bist du die Person, die beim Training auf die Letzten wartet, im Verein ein neues Format startet oder online zeigt, wie ein Wettkampf wirklich läuft.</p>
+        <p>Als Ambassador kannst du Bauerfeind Sports im Training erleben, deine Erfahrungen teilen und mit uns eigene Ideen umsetzen. Wie das aussieht, hängt von dir und deinem Sport ab.</p>
+        <a class="text-link" href="#team">Entdecke ihre Geschichten <span aria-hidden="true">↓</span></a>
+      </div>
+      <div class="community-photos">
+        <img class="community-court" src="/assets/ambassador-volleyball.webp" width="1000" height="667" alt="Zwei Beachvolleyballspieler beim gemeinsamen Training." loading="lazy">
+        <img class="community-trail" src="/assets/ambassador-trail.webp" width="1150" height="431" alt="Zwei Läuferinnen in bunten Sportsocken laufen einen felsigen Trail hinauf." loading="lazy">
+      </div>
+    </section>
+
+    <section class="team-section" id="team" aria-labelledby="team-title">
+      <div class="shell">
+        <div class="team-heading">
+          <div>
+            <p class="eyebrow">Gesichter aus dem Sport</p>
+            <h2 id="team-title">Was uns antreibt.</h2>
+          </div>
+          <p class="team-intro">Die Hahners auf der Marathonstrecke, Thomas auf der Laufbahn, Julian auf der Piste. Drei Einblicke in das, was Sport für sie ausmacht.</p>
+        </div>
+        <div class="profile-grid">
+          <article class="profile">
+            <img class="profile-image" src="/assets/hahner.webp" alt="Anna und Lisa Hahner beim Stretching" width="800" height="533" loading="lazy">
+            <div class="profile-copy">
+              <p class="profile-sport">Marathon</p>
+              <h3>Anna &amp; Lisa Hahner</h3>
+              <blockquote>„Für uns gehört das Training des Kopfes genauso dazu, wie das Training des Körpers.“</blockquote>
+              <a class="text-link" href="https://www.bauerfeind-sports.de/marathon-training/" aria-label="Zum Marathon-Training mit Anna und Lisa Hahner">Zum Marathon-Training <span class="external-arrow" aria-hidden="true"></span></a>
+            </div>
+          </article>
+          <article class="profile">
+            <img class="profile-image profile-roehler" src="/assets/roehler.webp" alt="Thomas Röhler beim Krafttraining auf der Laufbahn" width="1600" height="600" loading="lazy">
+            <div class="profile-copy">
+              <p class="profile-sport">Leichtathletik</p>
+              <h3>Thomas Röhler</h3>
+              <p class="profile-detail">Der Olympiasieger im Speerwurf zeigt seine Lieblingsübungen für ein ganzheitliches Krafttraining.</p>
+              <a class="text-link" href="https://www.bauerfeind-sports.de/fitness-uebungen-mit-thomas-roehler/" aria-label="Zu den Fitnessübungen mit Thomas Röhler">Zu den Fitnessübungen <span class="external-arrow" aria-hidden="true"></span></a>
+            </div>
+          </article>
+          <article class="profile">
+            <img class="profile-image profile-witting" src="/assets/witting.webp" alt="Julian Witting im Skianzug mit Skiern auf der Schulter" width="800" height="800" loading="lazy">
+            <div class="profile-copy">
+              <p class="profile-sport">Wintersport</p>
+              <h3>Julian Witting</h3>
+              <blockquote>„Das Wichtigste ist, dass das Skifahren Spaß macht.“</blockquote>
+              <a class="text-link" href="https://www.bauerfeind-sports.de/interview-julian-witting/" aria-label="Zum Interview mit Julian Witting">Zum Interview <span class="external-arrow" aria-hidden="true"></span></a>
+            </div>
+          </article>
         </div>
       </div>
     </section>
 
-    <section class="application-section" id="programm" aria-labelledby="program-title">
+    <section class="application-section" aria-labelledby="application-title">
       <div class="shell application-layout">
-        <aside class="program">
-          <p class="eyebrow">Das Programm</p>
-          <h2 id="program-title">Gemeinsam<br>in Bewegung.</h2>
-          <p>Ob auf der Laufbahn, im Gym oder am Berg: Wir suchen Menschen, die ihren Sport leben und ihre Erfahrungen mit anderen teilen.</p>
-          <ul class="program-list">
-            <li><span class="program-mark" aria-hidden="true">✓</span><div><strong>Deinen Sport sichtbar machen</strong><p>Teile, was dich antreibt – vom Trainingsalltag bis zum Wettkampf.</p></div></li>
-            <li><span class="program-mark" aria-hidden="true">✓</span><div><strong>Produkte im Sport erleben</strong><p>Bring deine Erfahrungen mit Bauerfeind Sports in die Zusammenarbeit ein.</p></div></li>
-            <li><span class="program-mark" aria-hidden="true">✓</span><div><strong>Gemeinsam Ideen umsetzen</strong><p>Zeig uns, welche Inhalte oder Projekte du mit uns auf die Beine stellen willst.</p></div></li>
-          </ul>
-          <a class="text-link" href="#team">Gesichter kennenlernen <span aria-hidden="true">↓</span></a>
+        <aside class="application-guide" aria-labelledby="next-steps">
+          <h2 id="next-steps">Dein Weg ins Team.</h2>
+          <ol class="application-steps">
+            <li><div><strong>Erzähl uns von dir</strong><p>Was liebst du an deinem Sport? Wie begeisterst du andere dafür? Ein Beispiel aus deinem Alltag sagt uns mehr als ein perfektes Profil.</p></div></li>
+            <li><div><strong>Wir melden uns bei dir</strong><p>Wir schauen uns deine Bewerbung an und schreiben dir an die E-Mail-Adresse, die du angegeben hast.</p></div></li>
+            <li><div><strong>Wir lernen uns kennen</strong><p>Wenn deine Bewerbung zum Programm passt, sprechen wir über deine Ideen und darüber, wie deine Rolle im Team aussehen kann.</p></div></li>
+          </ol>
         </aside>
 
         <div class="application-card" id="bewerbung">
-          <h2>Deine Bewerbung</h2>
-          <p>Erzähl uns von dir, deinem Sport und deiner Community.</p>
+          <h2 id="application-title">Dein erster Schritt.</h2>
+          <p>Wir freuen uns auf deine Geschichte.</p>
           <p class="required-note">* Pflichtfelder</p>
           <p class="demo-note" id="demo-note" hidden>Vorschau: Bewerbungen werden hier nicht gespeichert. Bitte verwende Testdaten.</p>
           <noscript><p class="demo-note">Zum Absenden der Bewerbung muss JavaScript aktiviert sein.</p></noscript>
@@ -108,11 +162,12 @@
 
             <fieldset>
               <legend>Deine Social-Media-Kanäle</legend>
+              <p class="field-help" id="social-help">Du kannst dich auch ohne öffentliches Profil bewerben.</p>
               <div class="fields">
-                <label for="social">Hauptprofil als Link *<input id="social" name="social" type="url" inputmode="url" placeholder="https://…" maxlength="500" required></label>
                 <label for="followers">Followerzahl auf deinem Hauptprofil *
-                  <select id="followers" name="followers" required>
+                  <select id="followers" name="followers" aria-describedby="social-help" required>
                     <option value="" selected disabled>Bitte auswählen</option>
+                    <option value="no-public-profile">Kein öffentliches Profil</option>
                     <option>Unter 1.000</option>
                     <option>1.000–4.999</option>
                     <option>5.000–9.999</option>
@@ -122,6 +177,7 @@
                     <option>100.000 oder mehr</option>
                   </select>
                 </label>
+                <label for="social">Link zu deinem Hauptprofil <span id="social-required" hidden>*</span><input id="social" name="social" type="url" inputmode="url" placeholder="https://…" maxlength="500"></label>
                 <label class="full" for="additionalSocial">Weiteres Profil oder Website <span class="optional">(optional)</span><input id="additionalSocial" name="additionalSocial" type="url" inputmode="url" placeholder="https://…" maxlength="500"></label>
               </div>
             </fieldset>
@@ -151,43 +207,6 @@
             <p id="confirmation-text"></p>
             <button type="button" class="button button-primary" id="test-again" hidden>Erneut testen</button>
           </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="team-section" id="team" aria-labelledby="team-title">
-      <div class="shell">
-        <p class="eyebrow">Gesichter aus dem Sport</p>
-        <h2 id="team-title">Menschen, die bewegen.</h2>
-        <p class="team-intro">Lerne Sportlerinnen und Sportler kennen, die ihre Erfahrungen mit Bauerfeind Sports teilen.</p>
-        <div class="profile-grid">
-          <article class="profile">
-            <img class="profile-image" src="/assets/hahner.webp" alt="Anna und Lisa Hahner beim Stretching" width="800" height="533" loading="lazy">
-            <div class="profile-copy">
-              <p class="profile-sport">Marathon</p>
-              <h3>Anna &amp; Lisa Hahner</h3>
-              <blockquote>„Für uns gehört das Training des Kopfes genauso dazu, wie das Training des Körpers.“</blockquote>
-              <a class="text-link" href="https://www.bauerfeind-sports.de/marathon-training/" aria-label="Zum Marathon-Training mit Anna und Lisa Hahner">Zum Marathon-Training <span class="external-arrow" aria-hidden="true"></span></a>
-            </div>
-          </article>
-          <article class="profile">
-            <img class="profile-image profile-roehler" src="/assets/roehler.webp" alt="Thomas Röhler beim Krafttraining auf der Laufbahn" width="1600" height="600" loading="lazy">
-            <div class="profile-copy">
-              <p class="profile-sport">Leichtathletik</p>
-              <h3>Thomas Röhler</h3>
-              <p class="profile-detail">Der Olympiasieger im Speerwurf zeigt seine Lieblingsübungen für ein ganzheitliches Krafttraining.</p>
-              <a class="text-link" href="https://www.bauerfeind-sports.de/fitness-uebungen-mit-thomas-roehler/" aria-label="Zu den Fitnessübungen mit Thomas Röhler">Zu den Fitnessübungen <span class="external-arrow" aria-hidden="true"></span></a>
-            </div>
-          </article>
-          <article class="profile">
-            <img class="profile-image profile-witting" src="/assets/witting.webp" alt="Julian Witting im Skianzug mit Skiern auf der Schulter" width="800" height="800" loading="lazy">
-            <div class="profile-copy">
-              <p class="profile-sport">Wintersport</p>
-              <h3>Julian Witting</h3>
-              <blockquote>„Das Wichtigste ist, dass das Skifahren Spaß macht.“</blockquote>
-              <a class="text-link" href="https://www.bauerfeind-sports.de/interview-julian-witting/" aria-label="Zum Interview mit Julian Witting">Zum Interview <span class="external-arrow" aria-hidden="true"></span></a>
-            </div>
-          </article>
         </div>
       </div>
     </section>

@@ -3,10 +3,11 @@ const submit = document.querySelector('#submit-application');
 const errorMessage = document.querySelector('#form-error');
 const confirmation = document.querySelector('#confirmation');
 const testAgain = document.querySelector('#test-again');
-const urlFields = [form.elements.social, form.elements.additionalSocial];
+const { followers, social, additionalSocial } = form.elements;
+const socialRequired = document.querySelector('#social-required');
 let requestId;
 
-for (const field of urlFields) {
+for (const field of [social, additionalSocial]) {
   function checkUrl() {
     const hasWebAddress = /^https?:\/\//i.test(field.value);
     field.setCustomValidity(!field.value || hasWebAddress ? '' : 'Gib einen Link mit https:// oder http:// ein.');
@@ -14,6 +15,14 @@ for (const field of urlFields) {
   field.addEventListener('input', checkUrl);
   field.addEventListener('change', checkUrl);
 }
+
+function updateSocialRequirement() {
+  social.required = followers.value !== '' && followers.value !== 'no-public-profile';
+  socialRequired.hidden = !social.required;
+}
+
+followers.addEventListener('change', updateSocialRequirement);
+updateSocialRequirement();
 
 form.addEventListener('input', () => {
   requestId = undefined;
@@ -49,12 +58,13 @@ try {
       if (!response.ok) throw new Error(result.message);
 
       document.querySelector('#confirmation-label').textContent = result.demo ? 'Formularvorschau' : 'Bewerbung eingegangen';
-      document.querySelector('#confirmation-title').textContent = result.demo ? 'Testbewerbung abgeschlossen.' : 'Danke für deine Bewerbung!';
+      document.querySelector('#confirmation-title').textContent = result.demo ? 'Testbewerbung abgeschlossen.' : 'Dein erster Schritt ist gemacht.';
       document.querySelector('#confirmation-text').textContent = result.demo
         ? 'Der Formularablauf war erfolgreich. Deine Testdaten wurden nicht gespeichert.'
-        : 'Wir schauen uns deine Angaben an und melden uns über die E-Mail-Adresse, die du angegeben hast.';
+        : 'Danke, dass du deine Geschichte mit uns geteilt hast. Wir lesen deine Bewerbung und melden uns per E-Mail bei dir.';
       testAgain.hidden = !result.demo;
       form.reset();
+      updateSocialRequirement();
       requestId = undefined;
       form.hidden = true;
       confirmation.hidden = false;

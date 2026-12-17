@@ -26,3 +26,5 @@ Vor Veröffentlichung sind die verlinkten Datenschutzhinweise mit dem tatsächli
 ## Bild- und Textquellen
 
 Logo, Schriften und Sportfotografien stammen von [Bauerfeind Sports](https://www.bauerfeind-sports.de/). Die Profilkarten verlinken auf die jeweiligen redaktionellen Quellen für die [Hahner-Zwillinge](https://www.bauerfeind-sports.de/marathon-training/), [Thomas Röhler](https://www.bauerfeind-sports.de/fitness-uebungen-mit-thomas-roehler/) und [Julian Witting](https://www.bauerfeind-sports.de/interview-julian-witting/).
+
+Die Bildstrecke des Ambassador-Programms verwendet Motive aus den Themenwelten [Marathon-Vorbereitung](https://www.bauerfeind-sports.de/marathon-vorbereitung/), [Volleyball](https://www.bauerfeind-sports.de/volleyball/) und [Laufen](https://www.bauerfeind-sports.de/themenwelt-laufen/).
