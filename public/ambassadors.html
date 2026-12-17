@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Bewirb dich für das Bauerfeind Sports Ambassador-Programm und teile deine Leidenschaft für Sport mit deiner Community.">
+  <meta name="theme-color" content="#0042a0">
+  <title>Ambassador-Programm | Bauerfeind Sports</title>
+  <link rel="icon" href="/assets/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/styles.css">
+  <script type="module" src="/application.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#inhalt">Zum Inhalt springen</a>
+  <header class="site-header">
+    <div class="shop-services">
+      <a href="https://www.bauerfeind-sports.de/versand-zahlung/">Schnelle Lieferung</a>
+      <a href="https://www.bauerfeind-sports.de/retoure/">Kostenlose Retoure</a>
+    </div>
+    <div class="shell header-inner">
+      <a class="brand" href="/" aria-label="Bauerfeind Sports Startseite">
+        <img src="/assets/logo.svg" width="200" height="36" alt="Bauerfeind Sports">
+      </a>
+      <nav class="site-nav" aria-label="Seitennavigation">
+        <a href="https://www.bauerfeind-sports.de/produkte/">Produkte</a>
+        <a href="https://www.bauerfeind-sports.de/koerperteil/">Körperteil</a>
+        <a href="/#sportarten">Sportart</a>
+        <a href="https://www.bauerfeind-sports.de/themen/">Themen</a>
+        <a href="/ambassadors/" aria-current="page">Ambassadors</a>
+      </nav>
+      <a class="shop-link" href="https://www.bauerfeind-sports.de/">Zum Shop <span class="external-arrow" aria-hidden="true"></span></a>
+    </div>
+  </header>
+
+  <main id="inhalt">
+    <div class="shell page-links">
+      <nav class="breadcrumb" aria-label="Brotkrumennavigation">
+        <a href="/">Home</a><span aria-hidden="true">/</span>
+        <span aria-current="page">Ambassador-Programm</span>
+      </nav>
+      <nav class="program-nav" aria-label="Ambassador-Programm">
+        <a href="#programm">Das Programm</a>
+        <a href="#bewerbung">Bewerbung</a>
+        <a href="#team">Gesichter</a>
+      </nav>
+    </div>
+
+    <section class="hero" aria-labelledby="hero-title">
+      <img class="hero-image" src="/assets/ambassador-running.webp" width="1600" height="900" alt="" fetchpriority="high">
+      <div class="shell hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow hero-label">Ambassador-Programm</p>
+          <h1 id="hero-title">Dein Sport.<br>Dein Team.</h1>
+          <p>Du lebst für deinen Sport und steckst andere mit deiner Begeisterung an? Werde Teil des Bauerfeind Sports Ambassador-Teams.</p>
+          <a class="button button-primary" href="#bewerbung">Jetzt bewerben <span aria-hidden="true">→</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="application-section" id="programm" aria-labelledby="program-title">
+      <div class="shell application-layout">
+        <aside class="program">
+          <p class="eyebrow">Das Programm</p>
+          <h2 id="program-title">Gemeinsam<br>in Bewegung.</h2>
+          <p>Ob auf der Laufbahn, im Gym oder am Berg: Wir suchen Menschen, die ihren Sport leben und ihre Erfahrungen mit anderen teilen.</p>
+          <ul class="program-list">
+            <li><span class="program-mark" aria-hidden="true">✓</span><div><strong>Deinen Sport sichtbar machen</strong><p>Teile, was dich antreibt – vom Trainingsalltag bis zum Wettkampf.</p></div></li>
+            <li><span class="program-mark" aria-hidden="true">✓</span><div><strong>Produkte im Sport erleben</strong><p>Bring deine Erfahrungen mit Bauerfeind Sports in die Zusammenarbeit ein.</p></div></li>
+            <li><span class="program-mark" aria-hidden="true">✓</span><div><strong>Gemeinsam Ideen umsetzen</strong><p>Zeig uns, welche Inhalte oder Projekte du mit uns auf die Beine stellen willst.</p></div></li>
+          </ul>
+          <a class="text-link" href="#team">Gesichter kennenlernen <span aria-hidden="true">↓</span></a>
+        </aside>
+
+        <div class="application-card" id="bewerbung">
+          <h2>Deine Bewerbung</h2>
+          <p>Erzähl uns von dir, deinem Sport und deiner Community.</p>
+          <p class="required-note">* Pflichtfelder</p>
+          <p class="demo-note" id="demo-note" hidden>Vorschau: Bewerbungen werden hier nicht gespeichert. Bitte verwende Testdaten.</p>
+          <noscript><p class="demo-note">Zum Absenden der Bewerbung muss JavaScript aktiviert sein.</p></noscript>
+          <form id="application-form" method="post">
+            <fieldset>
+              <legend>Über dich</legend>
+              <div class="fields">
+                <label for="firstName">Vorname *<input id="firstName" name="firstName" autocomplete="given-name" maxlength="80" required></label>
+                <label for="lastName">Nachname *<input id="lastName" name="lastName" autocomplete="family-name" maxlength="80" required></label>
+                <label for="email">E-Mail-Adresse *<input id="email" name="email" type="email" autocomplete="email" maxlength="254" required></label>
+                <label for="location">Wohnort / Land *<input id="location" name="location" autocomplete="address-level2" placeholder="z. B. Leipzig, Deutschland" maxlength="120" required></label>
+              </div>
+            </fieldset>
+
+            <fieldset>
+              <legend>Dein Sport</legend>
+              <div class="fields">
+                <label for="sport">Hauptsportart *<input id="sport" name="sport" placeholder="z. B. Trailrunning" maxlength="120" required></label>
+                <label for="level">Wie betreibst du deinen Sport? *
+                  <select id="level" name="level" required>
+                    <option value="" selected disabled>Bitte auswählen</option>
+                    <option>Freizeit- / Breitensport</option>
+                    <option>Ambitionierter Amateursport</option>
+                    <option>Leistungs- / Profisport</option>
+                    <option>Coaching / Training</option>
+                    <option>Sonstiges</option>
+                  </select>
+                </label>
+                <label class="full" for="club">Verein, Team oder Community <span class="optional">(optional)</span><input id="club" name="club" maxlength="160"></label>
+              </div>
+            </fieldset>
+
+            <fieldset>
+              <legend>Deine Social-Media-Kanäle</legend>
+              <div class="fields">
+                <label for="social">Hauptprofil als Link *<input id="social" name="social" type="url" inputmode="url" placeholder="https://…" maxlength="500" required></label>
+                <label for="followers">Followerzahl auf deinem Hauptprofil *
+                  <select id="followers" name="followers" required>
+                    <option value="" selected disabled>Bitte auswählen</option>
+                    <option>Unter 1.000</option>
+                    <option>1.000–4.999</option>
+                    <option>5.000–9.999</option>
+                    <option>10.000–24.999</option>
+                    <option>25.000–49.999</option>
+                    <option>50.000–99.999</option>
+                    <option>100.000 oder mehr</option>
+                  </select>
+                </label>
+                <label class="full" for="additionalSocial">Weiteres Profil oder Website <span class="optional">(optional)</span><input id="additionalSocial" name="additionalSocial" type="url" inputmode="url" placeholder="https://…" maxlength="500"></label>
+              </div>
+            </fieldset>
+
+            <fieldset>
+              <legend>Deine Motivation</legend>
+              <div class="fields">
+                <label class="full" for="motivation">Warum möchtest du mit Bauerfeind Sports zusammenarbeiten? *
+                  <textarea id="motivation" name="motivation" rows="4" maxlength="2000" placeholder="Was treibt dich an und was möchtest du gemeinsam mit uns erreichen?" required></textarea>
+                </label>
+                <label class="full" for="ideas">Welche Ideen bringst du mit? <span class="optional">(optional)</span>
+                  <textarea id="ideas" name="ideas" rows="3" maxlength="2000" placeholder="z. B. Trainingscontent, Produkttests oder ein Community-Event"></textarea>
+                </label>
+              </div>
+            </fieldset>
+
+            <label class="privacy" for="privacy">
+              <input id="privacy" name="privacy" type="checkbox" required>
+              <span>Ich habe die <a href="https://www.bauerfeind-sports.de/datenschutz/" target="_blank" rel="noopener">Datenschutzhinweise</a> gelesen und bin mit der Verarbeitung meiner Angaben zur Prüfung meiner Bewerbung einverstanden. *</span>
+            </label>
+            <button type="submit" class="button button-primary" id="submit-application" disabled>Bewerbung absenden <span aria-hidden="true">→</span></button>
+            <p class="form-status" id="form-error" role="alert" hidden></p>
+          </form>
+          <div class="confirmation" id="confirmation" tabindex="-1" hidden>
+            <p class="eyebrow" id="confirmation-label"></p>
+            <h3 id="confirmation-title"></h3>
+            <p id="confirmation-text"></p>
+            <button type="button" class="button button-primary" id="test-again" hidden>Erneut testen</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="team-section" id="team" aria-labelledby="team-title">
+      <div class="shell">
+        <p class="eyebrow">Gesichter aus dem Sport</p>
+        <h2 id="team-title">Menschen, die bewegen.</h2>
+        <p class="team-intro">Lerne Sportlerinnen und Sportler kennen, die ihre Erfahrungen mit Bauerfeind Sports teilen.</p>
+        <div class="profile-grid">
+          <article class="profile">
+            <img class="profile-image" src="/assets/hahner.webp" alt="Anna und Lisa Hahner beim Stretching" width="800" height="533" loading="lazy">
+            <div class="profile-copy">
+              <p class="profile-sport">Marathon</p>
+              <h3>Anna &amp; Lisa Hahner</h3>
+              <blockquote>„Für uns gehört das Training des Kopfes genauso dazu, wie das Training des Körpers.“</blockquote>
+              <a class="text-link" href="https://www.bauerfeind-sports.de/marathon-training/" aria-label="Zum Marathon-Training mit Anna und Lisa Hahner">Zum Marathon-Training <span class="external-arrow" aria-hidden="true"></span></a>
+            </div>
+          </article>
+          <article class="profile">
+            <img class="profile-image profile-roehler" src="/assets/roehler.webp" alt="Thomas Röhler beim Krafttraining auf der Laufbahn" width="1600" height="600" loading="lazy">
+            <div class="profile-copy">
+              <p class="profile-sport">Leichtathletik</p>
+              <h3>Thomas Röhler</h3>
+              <p class="profile-detail">Der Olympiasieger im Speerwurf zeigt seine Lieblingsübungen für ein ganzheitliches Krafttraining.</p>
+              <a class="text-link" href="https://www.bauerfeind-sports.de/fitness-uebungen-mit-thomas-roehler/" aria-label="Zu den Fitnessübungen mit Thomas Röhler">Zu den Fitnessübungen <span class="external-arrow" aria-hidden="true"></span></a>
+            </div>
+          </article>
+          <article class="profile">
+            <img class="profile-image profile-witting" src="/assets/witting.webp" alt="Julian Witting im Skianzug mit Skiern auf der Schulter" width="800" height="800" loading="lazy">
+            <div class="profile-copy">
+              <p class="profile-sport">Wintersport</p>
+              <h3>Julian Witting</h3>
+              <blockquote>„Das Wichtigste ist, dass das Skifahren Spaß macht.“</blockquote>
+              <a class="text-link" href="https://www.bauerfeind-sports.de/interview-julian-witting/" aria-label="Zum Interview mit Julian Witting">Zum Interview <span class="external-arrow" aria-hidden="true"></span></a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <a class="footer-brand" href="/" aria-label="Bauerfeind Sports Startseite"><img src="/assets/logo.svg" width="200" height="36" alt="Bauerfeind Sports"></a>
+      <nav aria-label="Service">
+        <a href="https://www.bauerfeind-sports.de/kontakt/">Kontakt</a>
+        <a href="https://www.bauerfeind-sports.de/impressum/">Impressum</a>
+        <a href="https://www.bauerfeind-sports.de/datenschutz/">Datenschutz</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
